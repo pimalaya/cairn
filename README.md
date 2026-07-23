@@ -1,11 +1,8 @@
-# 🪨 Cairn
+# 🪨 Cairn [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license) [![Spec](https://img.shields.io/badge/spec-CAIRN.md-informational)](./CAIRN.md)
 
 Tool-free convention that keeps, beside your code, a living spec of what the system does now plus a dated log of how it got there, readable by any agent, human or AI.
 
 *A cairn marks the trail and is built from every stone laid before it. Cairn does the same for a codebase: a description of what the system does today, standing on an honest record of every change that got it there.*
-
-[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
-[![Spec](https://img.shields.io/badge/spec-CAIRN.md-informational)](./CAIRN.md)
 
 ---
 
