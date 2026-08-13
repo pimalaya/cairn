@@ -90,6 +90,10 @@ Early and living. The spec is at **v0.1.0 (draft)** and will be refined. This re
 
 See [CAIRN.md](./CAIRN.md) for the formal specification. Discussion, issues, and alternative-language ports are all welcome.
 
+## Alternatives
+
+- [ai-prompt-auto-commit](https://github.com/pycalendar/ai-prompt-auto-commit/): pre-commit to automatically add all AI prompts to your commit message
+
 ## License
 
 Licensed under either of [Apache License, Version 2.0](./LICENSE-APACHE) or [MIT license](./LICENSE-MIT) at your option.
