@@ -2,7 +2,7 @@
 #
 # cairn init: scaffold a cairn/ root with empty spec/ changes/ log/.
 #
-# This is an OPTIONAL convenience. See ../../GUIDE.md to do the same by hand.
+# This is an OPTIONAL convenience. See ../../CAIRN.md to do the same by hand.
 #
 #   init [dir] [--base NAME]      dir defaults to the current directory
 

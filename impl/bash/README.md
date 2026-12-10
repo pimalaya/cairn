@@ -1,11 +1,11 @@
 # Cairn, bash port
 
-An optional reference implementation of the Cairn convention in bash (bash plus coreutils). Cairn needs no tooling, see [`../../GUIDE.md`](../../GUIDE.md). This port is a convenience for CI or a quick command.
+An optional reference implementation of the Cairn convention in bash (bash plus coreutils). Cairn needs no tooling, see [`../../CAIRN.md`](../../CAIRN.md). This port is a convenience for CI or a quick command.
 
 ## Scripts
 
 - [`init`](./init) scaffolds a `cairn/` root. Usage: `init [dir] [--base NAME]`.
-- [`verify`](./verify) checks conformance (CAIRN.md §8), read-only. Usage: `verify [dir] [--block]`. Exit 0 when conformant, 1 on violations, 2 with `--block`.
+- [`verify`](./verify) checks conformance (CAIRN.md §4), read-only. Usage: `verify [dir] [--block]`. Exit 0 when conformant, 1 on violations, 2 with `--block`.
 - `common.sh` holds shared helpers, sourced by both. It is not executed directly.
 
 ## Use

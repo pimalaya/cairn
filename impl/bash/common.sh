@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # Shared helpers for the Cairn bash reference port. Sourced, not executed.
-# This port is OPTIONAL. Cairn needs no tooling. See ../../GUIDE.md.
+# This port is OPTIONAL. Cairn needs no tooling. See ../../CAIRN.md.
 
 die() { printf 'cairn: %s\n' "$*" >&2; exit 2; }
 
